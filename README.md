@@ -6,5 +6,7 @@ This year, I did Advent of Code in Fortran. I thought this was a dead language, 
 
 No fancy build systems here.  Don't forget to include the utility and solver modules when compiling.  Example for day 1:
 
-` gfortran -std=f2023 aoc_utils.f90 day1_solver.f90 day1.f90 -o ./bin/day1
+```
+gfortran -std=f2023 aoc_utils.f90 day1_solver.f90 day1.f90 -o ./bin/day1
+```
 
