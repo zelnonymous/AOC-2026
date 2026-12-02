@@ -7,7 +7,7 @@ contains
     character(len=*), intent(in) :: file_name
     character(len=:), allocatable :: lines(:)
     integer :: unit, ios, line_count, max_len, i, line_len
-    character(1000) :: buffer
+    character(10000) :: buffer
     
     open(newunit=unit, file=file_name, status="old", action="read")
     line_count = 0
